@@ -1,1 +1,1 @@
-### Denizen Player Models Wiki
+### Installation
