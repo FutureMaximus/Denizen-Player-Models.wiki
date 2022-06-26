@@ -6,6 +6,6 @@
 
 - Put dplayermodels.dsc and dplayermodels_core.dsc in your Denizen scripts folder.
 
-- Optional: Put dplayermodels_emotes.dsc and dplayermodels_emotes_config.dsc in your Denizen scripts folder
+- Optional: Put dplayermodels_emotes.dsc and dplayermodels_emotes_config.dsc in your Denizen scripts folder for emotes.
 
 Afterwards do /pmodel reload
