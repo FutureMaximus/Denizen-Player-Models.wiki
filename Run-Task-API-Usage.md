@@ -14,6 +14,6 @@
 # To move the player model to a single frame of an animation (timespot is a decimal number of seconds from the start of the animation)
 - run pmodels_move_to_frame def.root_entity:<[root]> def.animation:idle def.timespot:0.5
 # To remove the player model
-#- run pmodels_remove_model def.root_entity:<[root]>
+- run pmodels_remove_model def.root_entity:<[root]>
 # To remove external parts of player model
 - run pmodels_remove_external_parts def.root_entity:<[root]>
