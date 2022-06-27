@@ -1,8 +1,8 @@
 # To spawn the player model
-- run pmodels_spawn_model def.location:<player.location> def.player:<player[FutureMaximus]> save:spawned
+- run pmodels_spawn_model def.location:<player.location> def.player:<player> save:spawned
 - define root <entry[spawned].created_queue.determination.first>
 # To spawn the player model that only shows for one player (useful for cutscenes)
-- run pmodels_spawn_model def.location:<player.location> def.player:<player[FutureMaximus]> def.show_to:<player[FutureMaximus]> save:spawned
+- run pmodels_spawn_model def.location:<player.location> def.player:<player> def.show_to:<player[FutureMaximus]> save:spawned
 - define root <entry[spawned].created_queue.determination.first>
 # To move the whole player model
 - teleport <[root]> <player.location>
