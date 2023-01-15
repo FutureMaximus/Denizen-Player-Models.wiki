@@ -8,7 +8,7 @@
 - teleport <[root]> <player.location>
 - run pmodels_reset_model_position def.root_entity:<[root]>
 ## Start an automatic animation
-- run pmodels_animate def.root_entity:<[root]> def.animation:idle
+- run pmodels_animate def.root_entity:<[root]> def.animation:idle def.lerp_in:<duration[1s]> def.reset:false
 ## End an automatic animation
 - run pmodels_end_animation def.root_entity:<[root]>
 ## Move the player model to a single frame of an animation (timespot is a decimal number of seconds from the start of the animation)
